@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="272" height="152" viewBox="0 0 272 152" role="img" aria-label="Grant Tracker: CRM for a small funding team. Gemini reads grant pages, a person approves. Built with Next.js · Supabase · Gemini"><style>
-text{font-family:-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace}
-.fl{stroke-dasharray:3 22;animation:fl 2.2s linear infinite}
-.lp{stroke-dasharray:4 5;animation:fl 1.4s linear infinite reverse}
-.pu{animation:pu 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
-@keyframes fl{to{stroke-dashoffset:-25}}
-@keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.6)}}
-</style><rect x=".5" y=".5" width="271" height="151" rx="14" fill="#0f1720" stroke="#1e2a33"/><text x="20" y="38" font-size="16" font-weight="600" fill="#f2f5f8" text-anchor="start">Grant Tracker</text><text x="20" y="64" font-size="13" font-weight="400" fill="#9fb0bd" text-anchor="start">CRM for a small funding team.</text><text x="20" y="84" font-size="13" font-weight="400" fill="#9fb0bd" text-anchor="start">Gemini reads grant pages, a</text><text x="20" y="104" font-size="13" font-weight="400" fill="#9fb0bd" text-anchor="start">person approves.</text><text x="20" y="134" font-size="11" font-weight="400" fill="#5eead4" text-anchor="start" class="m">Next.js · Supabase · Gemini</text></svg>
